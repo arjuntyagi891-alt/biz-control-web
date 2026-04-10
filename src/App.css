@@ -1,0 +1,286 @@
+body{
+   margin: 0;
+   font-family: Arial,sans-serif;
+}
+/* Full screen container */
+.container {
+  height: 100vh;
+  width: 100%;
+  background: url("https://images.unsplash.com/photo-1497366216548-37526070297c")
+    no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Blur overlay */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Main content */
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+}
+/* Made In BHARAT (FLAG + TEXT) */
+.made-in {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.made-in img {
+  width: 50px;
+  height: 30px;
+}
+
+.logo-box {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 10px;
+
+  border: 3px solid #1a1a4f;
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: white;
+}
+
+.logo-box img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Title */
+.title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #1a1a4f;
+  margin-bottom: 2px;   /* very small gap */
+}
+
+/* SubTitle */
+.subtitle {
+  margin-top: 0;        /* remove default gap */
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #1a1a4f;
+}
+
+
+.welcome-text {
+  margin: 20px 0;
+  font-weight: bold;
+  font-size: 35px;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 20px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 12px;
+  background-color: #1a1a4f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+
+button:hover {
+  background-color: #2d2d7a;
+}
+
+/*Login Page */
+ .login-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.login-welcome {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.brand {
+  color: #1a1a4f;
+}
+
+.login-tagline {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a4f;
+  margin-top: 0;
+  margin-bottom: 40px;
+}
+
+.login-heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 16px;
+}
+
+.phone-input-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 30px;
+  padding: 14px 16px;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.phone-input-box input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+  background: transparent;
+  color: #999;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+}
+
+
+.signup-text {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+}
+
+.signup-link {
+  color: #1a1a4f;
+  cursor: pointer;
+  font-weight: 700;
+}
+ /* Flag dropdown in phone input */
+.flag-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding-right: 8px;
+  border-right: 1px solid #ddd;
+}
+
+.flag-img {
+  width: 32px;
+  height: 22px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.dropdown-arrow {
+  font-size: 11px;
+  color: #555;
+}
+
+/* Country Picker Modal */
+.picker-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.picker-modal {
+  background: white;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 20px 20px 0 0;
+  padding: 24px 20px 10px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.picker-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a4f;
+  margin: 0 0 12px;
+}
+
+.picker-search {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  font-size: 16px;
+  outline: none;
+  color: #aaa;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.picker-list {
+  overflow-y: auto;
+  flex: 1;
+}
+
+.picker-item {
+  display: flex;
+  align-items: center;
+  padding: 14px 4px;
+  border-bottom: 1px solid #f2f2f2;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.picker-item:hover {
+  background: #f9f9f9;
+}
+
+.picker-flag-img {
+  width: 36px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.picker-name {
+  flex: 1;
+  font-size: 15px;
+  color: #222;
+}
+
+.picker-dial {
+  font-size: 15px;
+  color: #555;
+  font-weight: 500;
+}
