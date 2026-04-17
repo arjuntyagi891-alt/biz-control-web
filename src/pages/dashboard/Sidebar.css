@@ -1,0 +1,297 @@
+/* ─────────────────────────────────────────────────────────────
+   Sidebar.css
+   Fixed left sidebar — website layout
+   Expanded: 260px | Collapsed: 64px (icons only)
+   Uses CSS variables from App.css
+───────────────────────────────────────────────────────────── */
+
+/* ── Sidebar shell ────────────────────────────────────────── */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e8e8e8;
+  box-shadow: 2px 0 12px rgba(26, 43, 126, 0.07);
+  display: flex;
+  flex-direction: column;
+  z-index: 200;
+  transition: width 0.25s ease;
+  overflow: hidden;
+}
+
+.sidebar--open      { width: 260px; }
+.sidebar--collapsed { width: 64px; }
+
+/* ── Header — navy background ─────────────────────────────── */
+.sidebar__header {
+  background: var(--brand-navy);
+  padding: 18px 14px 16px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 80px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+/* Company avatar circle */
+.sidebar__avatar {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.sidebar__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Header text info */
+.sidebar__header-info {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* "Biz Control" brand text */
+.sidebar__brand {
+  margin: 0 0 3px 0;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  letter-spacing: 0.3px;
+}
+
+/* Referral row */
+.sidebar__referral-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.sidebar__referral-text {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 10.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar__copy-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.65);
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 4px;
+  transition: color 0.15s, background 0.15s;
+}
+
+.sidebar__copy-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.sidebar__copy-btn:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ── Scrollable nav ───────────────────────────────────────── */
+.sidebar__nav {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 6px 0;
+}
+
+.sidebar__nav::-webkit-scrollbar { width: 3px; }
+.sidebar__nav::-webkit-scrollbar-track { background: transparent; }
+.sidebar__nav::-webkit-scrollbar-thumb { background: #e0e0e0; border-radius: 2px; }
+
+.sidebar__menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Menu item button ─────────────────────────────────────── */
+.sidebar__item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 12px;
+  background: none;
+  border: none;
+  border-right: 3px solid transparent;
+  cursor: pointer;
+  color: #2c2c2c;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* Collapsed: center the icon */
+.sidebar--collapsed .sidebar__item {
+  justify-content: center;
+  padding: 7px 0;
+  gap: 0;
+}
+
+.sidebar__item:hover {
+  background: #f0f3ff;
+  color: var(--brand-navy);
+}
+
+.sidebar__item:hover .sidebar__icon-box {
+  background: #dde3ff;
+  color: var(--brand-navy);
+}
+
+/* Active state — navy right border */
+.sidebar__item--active {
+  background: #eaedff;
+  color: var(--brand-navy);
+  border-right-color: var(--brand-navy);
+}
+
+.sidebar__item--active .sidebar__icon-box {
+  background: #d0d8ff;
+  color: var(--brand-navy);
+}
+
+/* Logout styling */
+.sidebar__item--logout {
+  color: #c62828;
+  margin-top: 2px;
+}
+
+.sidebar__item--logout .sidebar__icon-box {
+  background: #fff0f0;
+  color: #c62828;
+}
+
+.sidebar__item--logout:hover {
+  background: #fff5f5;
+  color: #b71c1c;
+}
+
+.sidebar__item--logout:hover .sidebar__icon-box {
+  background: #ffe0e0;
+  color: #b71c1c;
+}
+
+/* ── Icon box — light grey square with navy icon ──────────── */
+.sidebar__icon-box {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  background: #f0f0f0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-navy);
+  transition: background 0.15s, color 0.15s;
+}
+
+.sidebar__icon-box svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ── Label text ───────────────────────────────────────────── */
+.sidebar__item-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Footer: user info (expanded only) ───────────────────── */
+.sidebar__footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-top: 1px solid #f0f0f0;
+  background: #fafafa;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.sidebar__footer-avatar {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  background: var(--brand-navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.sidebar__footer-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sidebar__footer-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sidebar__footer-name {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a1a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar__footer-mobile {
+  margin: 2px 0 0 0;
+  font-size: 11px;
+  color: #888;
+  white-space: nowrap;
+}
+
+/* ── Responsive: mobile ───────────────────────────────────── */
+@media (max-width: 767px) {
+  /* On mobile, collapsed sidebar shows as a narrow strip */
+  .sidebar--open {
+    width: 240px;
+    /* Overlay on mobile */
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.18);
+  }
+}

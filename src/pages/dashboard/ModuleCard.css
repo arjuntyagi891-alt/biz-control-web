@@ -1,0 +1,80 @@
+/* ─────────────────────────────────────────────────────────────
+   ModuleCard.css
+   Matches exact card design from screenshots:
+   - Light grey card, rounded corners
+   - Icon top-left, count/badge top-right
+   - Label bottom-left
+───────────────────────────────────────────────────────────── */
+
+.module-card {
+  position: relative;
+  background: #f0f0f0;
+  border-radius: 14px;
+  padding: 14px 14px 16px 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 130px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  /* subtle border */
+  border: 1px solid #e0e0e0;
+}
+
+.module-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(26, 43, 126, 0.12);
+}
+
+.module-card:active {
+  transform: scale(0.97);
+}
+
+/* ── Badge: "Beta Testing" ────────────────────────────────── */
+.module-card__badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--brand-navy);
+  background: transparent;
+  letter-spacing: 0.2px;
+}
+
+/* ── Count: "0", "4" etc ──────────────────────────────────── */
+.module-card__count {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #222;
+}
+
+/* ── Icon wrapper ─────────────────────────────────────────── */
+.module-card__icon-wrap {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.module-card__icon {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Label ────────────────────────────────────────────────── */
+.module-card__label {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1a1a1a;
+  line-height: 1.3;
+  /* push to bottom */
+  margin-top: auto;
+}

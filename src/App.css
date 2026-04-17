@@ -151,11 +151,12 @@ button:hover {
 .phone-input-box {
   display: flex;
   align-items: center;
-  background: white;
-  border-radius: 30px;
+  background: #f2f2f2;
+  border-radius: 12px;
   padding: 14px 16px;
   gap: 8px;
-  margin-bottom: 16px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .phone-input-box input {
@@ -283,4 +284,393 @@ button:hover {
   font-size: 15px;
   color: #555;
   font-weight: 500;
+}
+
+/* ───── OTP Page ───── */
+.otp-page {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.otp-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #000;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.otp-desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.otp-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.otp-box {
+  width: 65px !important;
+  height: 65px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  border: none;
+  border-radius: 14px;
+  background: #f0f0f0;
+  color: #1a1a4f;
+  outline: none;
+  padding: 0;
+  margin: 0;
+}
+
+.otp-box:focus {
+  background: #e2e2f0;
+}
+
+.otp-timer {
+  margin-bottom: 24px;
+}
+
+.resend-text {
+  font-size: 15px;
+  color: #aaa;
+  font-weight: 600;
+}
+
+.resend-link {
+  color: #1a1a4f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.resend-inactive {
+  color: #aaa;
+  font-weight: 700;
+}
+
+.change-number {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #1a1a4f;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ═══════════════════════════════════════════
+   SIGN UP PAGE
+═══════════════════════════════════════════ */
+
+.signup-page {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 24px 32px;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.signup-title {
+  width: 100%;
+  font-size: 28px;
+  font-weight: 800;
+  color: #000;
+  margin: 0 0 24px;
+  text-align: left;
+}
+
+.signup-section-label {
+  width: 100%;
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  margin: 0 0 16px;
+  text-align: left;
+}
+
+/* ── Logo Upload ── */
+.signup-logo-wrapper {
+  margin-bottom: 32px;
+}
+
+.logo-upload-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #f0eeee;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+  padding: 0;
+  margin: 0;
+}
+
+.logo-upload-circle:hover {
+  background: #e4e2e2;
+}
+
+.logo-upload-label {
+  font-size: 13px;
+  color: #888;
+  font-weight: 500;
+}
+
+.logo-preview-container {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.logo-preview-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+.logo-upload-error {
+  border: 2px solid #cc0000;
+  background: #fff5f5;
+}
+
+.logo-delete-btn {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 30px !important;
+  height: 30px;
+  border-radius: 50%;
+  background: #cc0000;
+  border: 2px solid #fff;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  transition: background 0.2s;
+}
+
+.logo-delete-btn:hover {
+  background: #aa0000 !important;
+}
+
+/* ── Bottom Buttons ── */
+.signup-actions {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.btn-back {
+  flex: 1;
+  padding: 16px;
+  border-radius: 30px;
+  background: #e8e8e8;
+  color: #333;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin: 0;
+}
+
+.btn-back:hover {
+  background: #d5d5d5 !important;
+}
+
+.btn-next {
+  flex: 2;
+  padding: 16px;
+  border-radius: 30px;
+  background: #1a1a4f;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin: 0;
+}
+
+.btn-next:hover {
+  background: #2d2d7a !important;
+}
+
+.signin-text {
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+}
+
+.signin-link {
+  color: #1a1a4f;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* ── Signup Bottom Sheet Picker ── */
+.signup-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+}
+
+.signup-picker-btn {
+  width: 100%;
+  padding: 18px;
+  margin: 0;
+  border: none;
+  border-radius: 14px;
+  background: #1a1a4f;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.signup-picker-btn:hover {
+  background: #2d2d7a !important;
+}
+
+/* ── Form Fields ── */
+.form-field {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 16px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #f2f2f2;
+  font-size: 15px;
+  color: #333;
+  outline: none;
+  box-sizing: border-box;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus {
+  background: #e8e8f0;
+  box-shadow: 0 0 0 2px #1a1a4f22;
+}
+
+.form-input.input-error {
+  box-shadow: 0 0 0 2px #cc000044;
+}
+
+/* Select wrapper */
+.form-select-wrapper {
+  position: relative;
+  width: 100%;
+  background: #f2f2f2;
+  border-radius: 12px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.form-select-wrapper.input-error {
+  box-shadow: 0 0 0 2px #cc000044;
+}
+
+.form-select-wrapper.select-disabled {
+  opacity: 0.5;
+}
+
+.form-select {
+  width: 100%;
+  padding: 16px 40px 16px 18px;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: #888;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.form-select:disabled {
+  cursor: not-allowed;
+}
+
+.form-select option {
+  color: #333;
+}
+
+.select-arrow {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+  font-size: 13px;
+}
+
+/* Inline error text */
+.field-error {
+  display: block;
+  margin-top: 4px;
+  margin-left: 6px;
+  font-size: 12px;
+  color: #cc0000;
+  font-weight: 500;
+}
+
+/* phone-input-box error state */
+.phone-input-box.input-error {
+  box-shadow: 0 0 0 2px #cc000044;
+}
+
+/* ── 2-Column Form Grid ── */
+.form-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+/* Tablet and above → 2 columns */
+@media (min-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* form-field already has margin-bottom — remove it inside grid to let gap handle spacing */
+  .form-grid .form-field {
+    margin-bottom: 0;
+  }
 }

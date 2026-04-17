@@ -1,0 +1,23 @@
+/* ─────────────────────────────────────────────────────────────
+   DashboardLayout.css
+───────────────────────────────────────────────────────────── */
+
+.dash-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.dash-layout__main {
+  flex: 1;
+  min-width: 0;
+  transition: margin-left 0.25s ease;
+  background: #ffffff;
+}
+
+/* Prevent content jumping on mobile */
+@media (max-width: 767px) {
+  .dash-layout__main {
+    margin-left: 64px !important;
+  }
+}
